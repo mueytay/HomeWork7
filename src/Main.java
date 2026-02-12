@@ -71,7 +71,7 @@ public class Main {
             }
         System.out.println("            ");
         // Задача 5
-        int monthNumber = 10;
+        int monthNumber = 12;
             switch (monthNumber){
                 case 1:
                     System.out.println("Месяц Январь.Сезон зима");
